@@ -24,6 +24,8 @@ dialog{background:#13273a;border:1px solid #537b90;color:var(--ink);width:min(63
 @media(max-width:1000px){.hero-main{gap:30px}.hero h1{font-size:55px}.projects{grid-template-columns:repeat(2,minmax(0,1fr))}.section-top{align-items:flex-start;flex-direction:column}.filters{justify-content:flex-start}.skills-grid{grid-template-columns:1fr 1fr}.skills-grid .skillbox:last-child{grid-column:1/-1}.about-grid{gap:35px}.contact-inner{align-items:flex-start;flex-direction:column}.credential{padding:15px}}
 @media(max-width:720px){.wrap{width:calc(100% - 34px)}.nav{min-height:63px;flex-wrap:wrap;gap:12px;padding:11px 0}.menu{display:inline-flex}.nav nav{display:none;width:100%;background:#15283a;padding:12px;border-radius:8px;gap:0}.nav nav.open{display:grid}.nav nav a{padding:11px 10px}.nav .nav-contact{border:0}.hero-main{grid-template-columns:1fr;gap:30px;padding:50px 0 30px}.hero h1{font-size:clamp(38px,10vw,58px)}.hero .intro{font-size:16px;margin:17px 0 22px}.diagram{padding:19px}.credentials{grid-template-columns:1fr 1fr;margin-bottom:26px}.credential b{font-size:14px}.credential small{font-size:12px}.section-top h2,.about-grid h2{font-size:32px}section{padding:44px 0}.projects,.skills-grid,.about-grid{grid-template-columns:1fr}.skills-grid .skillbox:last-child{grid-column:auto}.project-content{padding:18px}.summary{min-height:auto}.about-grid{gap:25px}.contact-inner{padding:22px}.contact .actions{flex-shrink:1}.contact .actions .btn{flex:1}.project-top{height:118px}.footer{font-size:13px}.eyebrow{font-size:12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+.portrait-wrap{margin:0 0 20px;display:flex;align-items:center}.portrait{width:clamp(106px,12vw,144px);height:clamp(106px,12vw,144px);object-fit:cover;object-position:50% 33%;display:block;border-radius:50%;border:3px solid var(--accent);box-shadow:0 0 0 6px rgba(80,213,190,.09),0 12px 26px rgba(0,0,0,.24)}
 </style>
 </head>
 <body>
@@ -40,6 +42,7 @@ dialog{background:#13273a;border:1px solid #537b90;color:var(--ink);width:min(63
  <div class="wrap">
   <div class="hero-main">
    <div>
+    <div class="portrait-wrap"><img class="portrait" src="art-johnson.webp" alt="Arthur Johnson wearing a navy suit" width="1535" height="1536" fetchpriority="high"></div>
     <p class="eyebrow">Information technology & cybersecurity</p>
     <h1>Built on discipline.<br>Driven by <span>technology.</span></h1>
     <p class="intro">I'm Arthur Johnson, an Information Technology graduate and Boeing Production Coordinator with hands-on lab experience in identity management, security operations and enterprise infrastructure.</p>
